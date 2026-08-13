@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+@config "../tailwind.config.js";
+/* @theme {
+  --color-background: #F7F3EF;
+  --color-darkGreen: #1F4C42;
+  --color-lightGreen: #D8E6D8;
+  --color-pink: #f2a9a2;
+  --color-cream: #FBF7F4;
+  --color-text: #232323;
+  --color-border: #ECE8E4;
+} */
+@theme{
+    --font-dancing-script: "Dancing Script", "cursive";
+    --font-playfair: "Playfair", "serif";
+    --font-Cormorant: "Cormorant Garamond", "serif";
+}
+
+
+
+#cards::-webkit-scrollbar{
+  display: none;
+}
