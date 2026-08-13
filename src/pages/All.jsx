@@ -9,7 +9,7 @@ const All = ({ id, name, fabric, price, image }) => {
   return (
     <Link to={`/CollectionItemsDetail/${id}`}>
       <div className='flex flex-col shrink-0 mt-2 bg-warmCream font-playfair rounded-xl w-70 md:w-62 lg:w-72 h-full items-center cursor-pointer scale-95 shadow-[0_0_15px_rgba(105,102,80,1)] transition-all duration-300 hover:scale-90'>
-        <img src={image} alt="" className=' h-60 lg:h-70 w-full rounded-t-xl object-contain' />
+        <img src={image} alt="" className=' h-60 lg:h-70 w-full rounded-t-xl' />
         <p className='font-bold font-playfair text-darkGreen'>{name}</p>
         <p className='text-gray-400  text-[8px] sm:text-[10px] md:text-[12px] lg:text-[14px]'>{fabric}</p>
         <p className='font-Cormorant font-bold text-darkGreen'>{price}</p>
